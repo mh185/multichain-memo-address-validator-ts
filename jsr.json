@@ -1,0 +1,6 @@
+{
+  "name": "@mh185/multichain-memo-address-validator",
+  "version": "1.0.0",
+  "license": "MIT",
+  "exports": "./mod.ts"
+}
